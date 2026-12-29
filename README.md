@@ -4,7 +4,7 @@
  
  - 🔭 I’m currently working on [The Missing](https://itunes.apple.com/us/app/the-missing/id1381186076?ls=1&mt=8) && [Hacker News](https://itunes.apple.com/us/app/hacked-news/id1378077153?ls=1&mt=8)
 
-- 🌱 I’m currently learning **SwiftC 6 oncurrency, AI/ML**
+- 🌱 I’m currently learning **Swift6 Concurrency, AI/ML**
 
 - 💻 All of my projects are available at [https://cmcgheit.github.io](https://cmcgheit.github.io)
 
