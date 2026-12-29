@@ -21,4 +21,4 @@
 
 <p><img align="left" src="https://github-readme-stats-gamma-lac-73.vercel.app/api/top-langs?username=cmcgheit&show_icons=true&locale=en&layout=compact" alt="cmcgheit" /></p>
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats-gamma-lac-73.vercel.app/api?username=cmcgheit&show_icons=true&locale=en" alt="cmcgheit" /></p>
+<p>&nbsp;<img align="center" src="https://github-stats-extended.vercel.app/api?username=cmcgheit&rank_icon=percentile&include_all_commits=true&theme=light_github" alt="cmcgheit" /></p>
